@@ -1,10 +1,9 @@
 import type { Metadata } from 'next'
 import RegistrationForm from './RegistrationForm'
+import { nextClass } from '../../lib/nextClass'
 
-// ─── Edit class details here ──────────────────────────────────────────
-const CLASS_DAY = 'Saturday'
-const CLASS_TIME = '11:00 AM Eastern (ET)'
-// ──────────────────────────────────────────────────────────────────────
+// Re-check the date every hour so the page always shows the upcoming class.
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   title: 'Skills To Income™ — Free Live Class | Limitless Intelligence Systems™',
@@ -54,6 +53,9 @@ const professions = [
 ]
 
 export default function SkillsToIncomePage() {
+  const next = nextClass()
+  const CLASS_DAY = next.label
+  const CLASS_TIME = next.time
   return (
     <div className="sti">
       {/* eslint-disable-next-line @next/next/no-page-custom-font */}

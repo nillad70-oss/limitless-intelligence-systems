@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server'
+import { CLASS_NAME, nextClass } from '../../../lib/nextClass'
 
 // ─────────────────────────────────────────────────────────────────────
 // Skills To Income™ registration → GoHighLevel
@@ -50,7 +51,9 @@ export async function POST(req: Request) {
     email,
     phone,
     profession,
-    event: 'Skills To Income',
+    class_name: CLASS_NAME,
+    class_date: nextClass().iso, // GHL uses this for 24h / 1h reminders
+    class_date_label: `${nextClass().label}, ${nextClass().time}`,
     source: 'limitlessintelligencesystems.com/skills-to-income',
     registered_at: new Date().toISOString(),
   }
