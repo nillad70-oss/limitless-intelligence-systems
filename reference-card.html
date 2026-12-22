@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:LS;src:url(cinzel-700.woff2);font-weight:700}
+@font-face{font-family:MS;src:url(montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:MS;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:MS;src:url(montserrat-latin-800-normal.woff2);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:radial-gradient(ellipse at 50% 30%,#fffaf0 0%,#f6ead3 55%,#ead6b0 100%);font-family:MS;color:#1a1410;position:relative}
+.frame{position:absolute;inset:22px;border:3px solid #c9a24a;border-radius:6px}
+.frame2{position:absolute;inset:32px;border:1px solid rgba(201,162,74,.55);border-radius:4px}
+.sweep{position:absolute;width:900px;height:900px;border-radius:50%;border:26px solid transparent;border-top-color:rgba(212,170,80,.28);transform:rotate(-30deg);left:-520px;top:-420px}
+.sweep.b{left:700px;top:820px;transform:rotate(150deg)}
+.wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:48px}
+.logo{width:270px;height:auto;filter:drop-shadow(0 6px 10px rgba(90,60,10,.25))}
+.bi{display:flex;align-items:center;gap:22px;margin-top:10px;font-family:LS;font-size:34px;letter-spacing:7px;color:#2a1d10}
+.bi i{display:block;width:90px;height:2px;background:linear-gradient(90deg,transparent,#c9a24a)}
+.bi i:last-child{transform:scaleX(-1)}
+.h1{font-family:LS;font-size:52px;margin-top:20px;letter-spacing:1px}
+.money{margin-top:8px;padding:0 70px;background:linear-gradient(100deg,#b8862b,#f3d27a 45%,#c99a3a);transform:skewX(-8deg);box-shadow:0 8px 20px rgba(120,80,10,.25)}
+.money span{display:block;transform:skewX(8deg);font-family:LS;font-size:128px;line-height:140px;color:#120d08}
+.h2{font-family:LS;font-size:80px;margin-top:4px;line-height:88px}
+.who{margin-top:12px;border:2px solid #c9a24a;border-radius:8px;padding:10px 34px;font-size:30px;font-weight:600;background:rgba(255,255,255,.55)}
+.who b{font-weight:800}
+.stats{display:flex;gap:18px;margin-top:24px}
+.st{width:300px;height:128px;border-radius:16px;border:3px solid #d6b25e;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 8px 18px rgba(60,10,20,.25)}
+.st.r{background:linear-gradient(160deg,#8a1c2c,#5a0d1a)}
+.st.k{background:linear-gradient(160deg,#2a2420,#0e0b09)}
+.st .n{font-family:LS;font-size:56px;line-height:62px}
+.st .u{font-size:30px;font-weight:600}
+.note{margin-top:10px;font-size:22px;font-weight:600;background:#e9c96f;border-radius:20px;padding:4px 28px}
+.strat{display:flex;align-items:center;gap:22px;margin-top:20px}
+.strat i{display:block;width:150px;height:2px;background:linear-gradient(90deg,transparent,#c9a24a)}
+.strat i:last-child{transform:scaleX(-1)}
+.strat span{font-family:LS;font-size:36px;background:linear-gradient(100deg,#c99a3a,#f3d27a,#c99a3a);padding:4px 26px;border-radius:6px}
+.lines{margin-top:12px;text-align:center;font-size:30px;font-weight:500;line-height:42px}
+.banner{margin-top:20px;width:940px;padding:14px 0;text-align:center;background:linear-gradient(160deg,#8a1c2c,#5a0d1a);border-top:4px solid #d6b25e;border-bottom:4px solid #d6b25e;color:#fff;font-family:LS;font-size:44px;line-height:54px;clip-path:polygon(4% 0,96% 0,100% 50%,96% 100%,4% 100%,0 50%)}
+.src{position:absolute;bottom:46px;left:0;right:0;text-align:center;font-size:22px;font-style:italic;font-weight:500;color:#3a2c1c}
+</style></head><body>
+<div class="sweep"></div><div class="sweep b"></div>
+<div class="frame"></div><div class="frame2"></div>
+<div class="wrap">
+  <img class="logo" src="logo.png">
+  <div class="bi"><i></i>BUSINESS INTELLIGENCE<i></i></div>
+  <div class="h1">FROM GOLDMAN SACHS TO A</div>
+  <div class="money"><span>$5M+</span></div>
+  <div class="h2">AI BUSINESS</div>
+  <div class="who"><b>Nate Herk, 24</b> &nbsp;|&nbsp; AI education entrepreneur</div>
+  <div class="stats">
+    <div class="st r"><div class="n">~3,100</div><div class="u">paid members</div></div>
+    <div class="st k"><div class="n">× $129</div><div class="u">per month</div></div>
+    <div class="st r"><div class="n">≈ $400K</div><div class="u">per month</div></div>
+  </div>
+  <div class="note">Estimated gross subscription revenue</div>
+  <div class="strat"><i></i><span>THE STRATEGY</span><i></i></div>
+  <div class="lines">Educate for free. Build trust. Grow a community.<br>Monetize practical solutions.</div>
+  <div class="banner">YOUR EXPERIENCE + AI =<br>NEW OPPORTUNITIES</div>
+</div>
+<div class="src">Source: Fortune, Dec. 20, 2026 &nbsp;|&nbsp; Founder-reported revenue, not profit.</div>
+</body></html>
